@@ -1,0 +1,15 @@
+{
+  "name": "Apártalo · Reserva tu cita",
+  "short_name": "Apártalo",
+  "description": "Encuentra negocios cerca y reserva tu cita en segundos.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf4ed",
+  "theme_color": "#303b65",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

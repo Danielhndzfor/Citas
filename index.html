@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Apártalo · Reserva tu cita</title>
+    <meta name="description" content="Apártalo: encuentra negocios cerca de ti y aparta tu cita en segundos, solo con tu nombre y teléfono." />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#303b65" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet" />
+    <script>
+      // Aplica el tema antes de pintar para que no parpadee.
+      (function () {
+        var t = localStorage.getItem('theme');
+        var dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.classList.add('dark');
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-D3JV6DQ9.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-CfABQbNW.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-dom-GAoyprXd.js">
+    <link rel="modulepreload" crossorigin href="/assets/core-Beo8IjWO.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-D_F13M08.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
